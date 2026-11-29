@@ -35,7 +35,7 @@ sensor / device → MQTT → automation → service → interface → result
 <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 
-<a href="https://github.com/ZeroDaylight0/github-GUI"><img src="https://raw.githubusercontent.com/ZeroDaylight0/github-GUI/main/docs/screenshots/history.png" width="820" alt="Grafit: commit history with a branch graph and a highlighted diff"></a>
+<a href="https://github.com/ZeroDaylight0/github-GUI"><img src="https://raw.githubusercontent.com/ZeroDaylight0/github-GUI/main/docs/screenshots/workspaces.png" width="820" alt="Grafit: task workspaces with their changes and a highlighted diff"></a>
 
 **[Download](https://github.com/ZeroDaylight0/github-GUI/releases/latest)** · **[Try it in the browser](https://zerodaylight0.github.io/github-GUI/)** · **[Source](https://github.com/ZeroDaylight0/github-GUI)**
 
