@@ -2,7 +2,7 @@
 
 # Hi, I am `ZeroDaylight0` 👋
 
-### IoT • Smart Home • Automation • Infrastructure • Software
+### IoT • Smart Home • Automation • Infrastructure • Desktop & Web Software
 
 I build practical systems that connect hardware, networks and code into one
 working environment.
@@ -12,6 +12,7 @@ sensor / device → MQTT → automation → service → interface → result
 ```
 
 <a href="https://github.com/ZeroDaylight0?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github" alt="GitHub projects"></a>
+<a href="https://zerodaylight0.github.io/github-GUI/"><img src="https://img.shields.io/badge/Live%20demo-Grafit-7b4cf5?style=for-the-badge" alt="Grafit live demo"></a>
 <a href="https://zerodaylight0.github.io/WEB_DisplayMaker_esp32/"><img src="https://img.shields.io/badge/Live%20demo-PixelForge-c3f36b?style=for-the-badge" alt="PixelForge live demo"></a>
 <a href="https://zerodaylight0.github.io/PUBG-tracker/"><img src="https://img.shields.io/badge/Live%20demo-PUBG%20Tracker-f2a900?style=for-the-badge" alt="PUBG Tracker live demo"></a>
 
@@ -19,7 +20,45 @@ sensor / device → MQTT → automation → service → interface → result
 
 ---
 
-## 🚀 Projects
+## ⭐ Featured: Grafit
+
+<div align="center">
+
+<a href="https://github.com/ZeroDaylight0/github-GUI"><img src="https://raw.githubusercontent.com/ZeroDaylight0/github-GUI/main/src-tauri/icons/128x128@2x.png" width="80" alt="Grafit logo"></a>
+
+### A fast desktop Git client for Windows, macOS and Linux
+
+<a href="https://github.com/ZeroDaylight0/github-GUI/releases/latest"><img src="https://img.shields.io/github/v/release/ZeroDaylight0/github-GUI?style=flat-square&color=7b4cf5&label=release" alt="Latest release"></a>
+<a href="https://github.com/ZeroDaylight0/github-GUI/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ZeroDaylight0/github-GUI/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status"></a>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
+<img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+
+<a href="https://github.com/ZeroDaylight0/github-GUI"><img src="https://raw.githubusercontent.com/ZeroDaylight0/github-GUI/main/docs/screenshots/history.png" width="820" alt="Grafit: commit history with a branch graph and a highlighted diff"></a>
+
+**[Download](https://github.com/ZeroDaylight0/github-GUI/releases/latest)** · **[Try it in the browser](https://zerodaylight0.github.io/github-GUI/)** · **[Source](https://github.com/ZeroDaylight0/github-GUI)**
+
+</div>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Simple or advanced</h4>
+      <p>Separate commits with drag and drop for everyday work; branches, pull requests, CI, rebase and conflicts when needed. GitHub, GitLab, Gitea, Bitbucket and Azure DevOps.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Hard to lose work</h4>
+      <p>Shows what a reset or rebase would lose, saves recovery points, checks the repository with Git Doctor and finds the breaking commit with bisect.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Light</h4>
+      <p>Rust and the system web view. About half the private memory of GitHub Desktop in <a href="https://github.com/ZeroDaylight0/github-GUI#performance-at-a-glance">published, reproducible measurements</a>.</p>
+    </td>
+  </tr>
+</table>
+
+## 🚀 More projects
 
 ### 🔌 Hardware and IoT
 
@@ -109,10 +148,12 @@ sensor / device → MQTT → automation → service → interface → result
 | 📡 MQTT | State exchange between devices, services and controllers |
 | 🔐 Networking and VPN | Remote access, segmentation and secure service connections |
 | 🤖 Automation | Python, PowerShell and small utilities for repetitive tasks |
-| 💻 Applications | Local web apps and data analysis tools |
+| 💻 Applications | Desktop apps (Rust, Tauri), local web apps and data analysis tools |
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/ESPHome-000000?style=flat-square&logo=esphome&logoColor=white" alt="ESPHome">
